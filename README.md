@@ -1,8 +1,8 @@
 # Deepak Raj
 
-Cybersecurity grad student at ASU, focusing on cloud security, threat detection, and incident response. CEH certified with hands-on experience across SOC workflows, cloud security audits, and network defense.
+Cybersecurity graduate student at Arizona State University focused on cloud security, threat detection, and incident response. CEH certified, with hands-on experience in SIEM alert triage, cloud security hardening, and network defense.
 
-Currently building hands-on cloud/DevSecOps security projects. Also interested in secure and trustworthy AI: making AI outputs verifiable and hard to manipulate.
+Currently building hands-on cloud and DevSecOps security projects, with an interest in secure and trustworthy AI.
 
 ---
 
@@ -17,27 +17,31 @@ Currently building hands-on cloud/DevSecOps security projects. Also interested i
 
 CEH · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI Analyst · AWS Academy Cloud Foundations · AWS Academy Cloud Architecting
 
-*In progress: AWS Certified Cloud Practitioner, AWS Security Specialty · ISC2 CC (course completed)*
+*In progress: AWS Certified Cloud Practitioner · AWS Certified Security – Specialty · ISC2 CC (course completed)*
 
 ---
 
 ### 🔧 Tools & Skills
 
-**Security:** Nmap · Gobuster · ffuf · Hydra · Burp Suite · Wireshark · Metasploit · John the Ripper · GTFOBins · MITRE ATT&CK · NIST CSF · Zero Trust · GRC
+**Security Operations:** Wazuh (SIEM) · Wireshark · MITRE ATT&CK · NIST CSF · Zero Trust · GRC
 
-**Cloud & Infrastructure:** AWS (IAM, S3, CloudFront, Lambda, API Gateway, VPC/NAT, GuardDuty) · Docker · Linux administration · Apache · MySQL · ufw · cron · GitHub Actions
+**Offensive Security:** Nmap · Burp Suite · Metasploit · Gobuster · ffuf · Hydra · John the Ripper · GTFOBins
 
-**Scripting:** Python · Bash · PowerShell · Perl · PHP · Node.js
+**Cloud & Infrastructure:** AWS (IAM, S3, CloudFront, Lambda, API Gateway, VPC/NAT, GuardDuty) · Docker · Kubernetes · Linux administration · Apache · MySQL · ufw · cron · GitHub Actions
+
+**Scripting (working knowledge):** Bash · Python · PowerShell
 
 ---
 
 ### 🚀 Projects
 
-| # | Project | Highlights | Status |
-|---|---------|------------|--------|
-| 1 | [CI/CD Security Pipeline (DevSecOps)](https://github.com/deepaakrajj/cicd-security-pipeline) | Security scanning in CI/CD | ✅ Done |
-| 2 | [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | K8s misconfiguration checks | ✅ Done |
-| 3 | [Secure IT Infrastructure Homelab](https://github.com/deepaakrajj/it-support-homelab) | Hardened LAMP app (SQLi/XSS/CSRF defenses, least privilege, ufw), Apache log analyzer that caught attack probes, AWS (least-privilege IAM, private S3 + CloudFront OAC, Lambda + API Gateway, NAT), leaked-key incident response, macOS/Windows security audit scripts | ✅ Done |
+| Project | Highlights |
+|---------|------------|
+| [Secure IT Infrastructure Homelab](https://github.com/deepaakrajj/it-support-homelab) | Hardened LAMP app (SQLi/XSS/CSRF defenses, least-privilege DB users, ufw); Apache log analyzer that caught attack probes and an exposed config file; AWS with least-privilege IAM, private S3 served only via CloudFront OAC, Lambda + API Gateway, VPC/NAT; leaked-key incident response; macOS and Windows security audit scripts |
+| [CI/CD Security Pipeline (DevSecOps)](https://github.com/deepaakrajj/cicd-security-pipeline) | GitHub Actions pipeline running Semgrep (SAST), Trivy (dependency scanning), and Gitleaks (secret detection) on every push; dependency failure traced to root cause and documented |
+| [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | Custom scanner for privileged containers, unsafe mounts, and missing NetworkPolicies, validated against a kube-bench baseline; 48 raw findings filtered to 8 actionable items and verified at zero after remediation |
+| LockRunner — Security & Policy Engine *(private repository, details on request)* | Owned the security layer of a Windows application allowlisting system: fixed a timing side-channel in authentication, built a tamper-evident audit trail, and ran 100 adversarial test cases that uncovered 14 security defects |
+| [CTF Write-ups](https://github.com/deepaakrajj/CTF-Write-ups) | TryHackMe challenge solutions and techniques |
 
 ---
 
