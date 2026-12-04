@@ -15,24 +15,29 @@ Currently building hands-on cloud/DevSecOps security projects. Also interested i
 
 ### 🏅 Certifications
 
-CEH · ISC2 CC · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI Analyst · AWS Academy Cloud Foundations · AWS Academy Cloud Architecting
+CEH · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI Analyst · AWS Academy Cloud Foundations · AWS Academy Cloud Architecting
 
-*In progress: AWS Certified Cloud Practitioner, AWS Security Specialty*
+*In progress: AWS Certified Cloud Practitioner, AWS Security Specialty · ISC2 CC (course completed)*
 
 ---
 
 ### 🔧 Tools & Skills
 
-Nmap · Gobuster · ffuf · Hydra · Burp Suite · Wireshark · Metasploit · John the Ripper · GTFOBins · Python · Bash · AWS IAM · GuardDuty · MITRE ATT&CK · NIST CSF · Zero Trust · GRC
+**Security:** Nmap · Gobuster · ffuf · Hydra · Burp Suite · Wireshark · Metasploit · John the Ripper · GTFOBins · MITRE ATT&CK · NIST CSF · Zero Trust · GRC
+
+**Cloud & Infrastructure:** AWS (IAM, S3, CloudFront, Lambda, API Gateway, VPC/NAT, GuardDuty) · Docker · Linux administration · Apache · MySQL · ufw · cron · GitHub Actions
+
+**Scripting:** Python · Bash · PowerShell · Perl · PHP · Node.js
 
 ---
 
 ### 🚀 Projects
 
-| # | Project | Status |
-|---|---------|--------|
-| 1 | [CI/CD Security Pipeline (DevSecOps)](https://github.com/deepaakrajj/cicd-security-pipeline) | ✅ Done |
-| 2 | [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | ✅ Done |
+| # | Project | Highlights | Status |
+|---|---------|------------|--------|
+| 1 | [CI/CD Security Pipeline (DevSecOps)](https://github.com/deepaakrajj/cicd-security-pipeline) | Security scanning in CI/CD | ✅ Done |
+| 2 | [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | K8s misconfiguration checks | ✅ Done |
+| 3 | [Secure IT Infrastructure Homelab](https://github.com/deepaakrajj/it-support-homelab) | Hardened LAMP app (SQLi/XSS/CSRF defenses, least privilege, ufw), Apache log analyzer that caught attack probes, AWS (least-privilege IAM, private S3 + CloudFront OAC, Lambda + API Gateway, NAT), leaked-key incident response, macOS/Windows security audit scripts | ✅ Done |
 
 ---
 
