@@ -8,7 +8,7 @@ Currently building hands-on cloud and DevSecOps security projects, with an inter
 
 ### 🎓 Education
 
-- **M.S. Computer Science (Cybersecurity)** — Arizona State University (Aug 2025 – May 2027), GPA 3.39
+- **M.S. Computer Science (Cybersecurity)** — Arizona State University (Aug 2025 – May 2027), GPA 3.52
 - **B.Tech Computer Science (Cybersecurity)** — SRM Institute of Science and Technology (Aug 2021 – May 2025)
 
 ---
@@ -17,7 +17,9 @@ Currently building hands-on cloud and DevSecOps security projects, with an inter
 
 CEH · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI Analyst · AWS Academy Cloud Foundations · AWS Academy Cloud Architecting
 
-*In progress: AWS Certified Cloud Practitioner · AWS Certified Security – Specialty · ISC2 CC (course completed)*
+*Training: ISC2 Certified in Cybersecurity (course completed)*
+
+*In progress: AWS Certified Cloud Practitioner · AWS Certified Security – Specialty*
 
 ---
 
