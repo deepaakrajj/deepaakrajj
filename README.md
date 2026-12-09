@@ -31,6 +31,7 @@ CEH · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI
 | [CI/CD Security Pipeline (DevSecOps)](https://github.com/deepaakrajj/cicd-security-pipeline) | GitHub Actions pipeline running Semgrep (SAST), Trivy (dependency scanning), and Gitleaks (secret detection) on every push; caught 3 Flask/Werkzeug CVEs and fixed them by upgrading to 3.0.3; dependency failure traced to root cause and documented |
 | [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | Python scanner (Kubernetes API) for privileged/root containers, hostPath mounts, missing resource limits, and missing NetworkPolicies; kube-bench CIS baseline (56 PASS / 14 FAIL / 61 WARN); 8 findings remediated to 0 |
 | LockRunner — Security & Policy Engine (private repository, details on request) | Owned the security layer of a Windows application allowlisting system: fixed a timing side-channel in authentication, built a tamper-evident audit trail, and ran 100 adversarial test cases that uncovered 14 security defects |
+| [Voting Data Brief (Excel)](https://github.com/deepaakrajj/csrd-data-brief) | Analyzed U.S. Census voter registration and turnout by race and ethnicity for the U.S. and Arizona (2020 vs 2024); Excel Tables, SUMIFS, dropdown dashboard, charts; all values checked against source counts; 1-page findings brief |
 | [CTF Write-ups](https://github.com/deepaakrajj/CTF-Write-ups) | TryHackMe challenge solutions and techniques |
 
 ### 💼 Experience
