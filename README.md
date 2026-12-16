@@ -29,7 +29,7 @@ CEH · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI
 
 **Offensive Security:** Nmap · Burp Suite · Metasploit · Gobuster · ffuf · Hydra · John the Ripper · GTFOBins
 
-**Cloud & Infrastructure:** AWS (IAM, S3, CloudFront, Lambda, API Gateway, VPC/NAT, GuardDuty) · Docker · Kubernetes · Linux administration · Apache · MySQL · ufw · cron · GitHub Actions
+**Cloud & Infrastructure:** AWS (IAM, S3, CloudFront, Lambda, API Gateway, VPC/NAT) · Docker · Kubernetes · Linux administration · Apache · MySQL · ufw · cron · GitHub Actions
 
 **Scripting (working knowledge):** Bash · Python · PowerShell
 
@@ -41,7 +41,7 @@ CEH · Zscaler ZTCA · Google Cybersecurity Professional Certificate · ArcX CTI
 |---------|------------|
 | [Secure IT Infrastructure Homelab](https://github.com/deepaakrajj/it-support-homelab) | Hardened LAMP app (SQLi/XSS/CSRF defenses, least-privilege DB users, ufw); Apache log analyzer that caught attack probes and an exposed config file; AWS with least-privilege IAM, private S3 served only via CloudFront OAC, Lambda + API Gateway, VPC/NAT; leaked-key incident response; macOS and Windows security audit scripts |
 | [CI/CD Security Pipeline (DevSecOps)](https://github.com/deepaakrajj/cicd-security-pipeline) | GitHub Actions pipeline running Semgrep (SAST), Trivy (dependency scanning), and Gitleaks (secret detection) on every push; dependency failure traced to root cause and documented |
-| [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | Custom scanner for privileged containers, unsafe mounts, and missing NetworkPolicies, validated against a kube-bench baseline; 48 raw findings filtered to 8 actionable items and verified at zero after remediation |
+| [Kubernetes Security Hardening Scanner](https://github.com/deepaakrajj/kubernetes-security-hardening) | Custom scanner for privileged containers, unsafe mounts, and missing NetworkPolicies, validated against a kube-bench baseline; 8 findings across 3 pods and 2 namespaces, all fixed and verified at zero on rescan |
 | LockRunner — Security & Policy Engine *(private repository, details on request)* | Owned the security layer of a Windows application allowlisting system: fixed a timing side-channel in authentication, built a tamper-evident audit trail, and ran 100 adversarial test cases that uncovered 14 security defects |
 | [CTF Write-ups](https://github.com/deepaakrajj/CTF-Write-ups) | TryHackMe challenge solutions and techniques |
 
